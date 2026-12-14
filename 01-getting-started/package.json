@@ -1,0 +1,18 @@
+{
+  "name": "getting-started",
+  "private": true,
+  "scripts": {
+    "publisher": "tsx src/publisher.ts",
+    "consumer": "tsx src/consumer.ts"
+  },
+  "dependencies": {
+    "amqplib": "^0.10.5",
+    "dotenv": "^16.6.1"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.7",
+    "@types/node": "^22.19.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
